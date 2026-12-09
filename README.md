@@ -3,6 +3,10 @@
 gcp_schedulerは、Google Cloud Schedulerを簡単に操作できるコマンドラインツールです。
 create、list、deleteのコマンドでCloud Schedulerのジョブを追加、表示、削除できます。
 
+## 動作要件
+
+- Ruby 3.3以上
+
 ## インストール
 
 ```
