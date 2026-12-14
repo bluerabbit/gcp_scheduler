@@ -36,7 +36,7 @@ module GcpScheduler
                              time_zone:   job[:time_zone],
                              params:      job[:params],
                              http_method: job[:http_method],
-                             headers:     job[:http_headers])
+                             headers:     job[:http_headers] || {})
         puts "Created #{job[:name]}"
       end
     end
